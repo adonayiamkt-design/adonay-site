@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Troque o domínio abaixo se registrar outro nome
+Sitemap: https://adonaypet.com.br/sitemap.xml
