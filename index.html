@@ -65,6 +65,8 @@
   .brand span{display:block;font-size:.72rem;color:var(--cinza);line-height:1.2}
   .nav-cta{background:var(--roxo);color:#fff;text-decoration:none;font-weight:700;
     padding:11px 18px;border-radius:10px;font-size:.9rem;white-space:nowrap}
+  .navlink{font-weight:700;font-size:.88rem;color:#3A3344;text-decoration:none;white-space:nowrap}
+  .navlink:hover{color:var(--roxo)}
 
   .hero{background:
       radial-gradient(1000px 480px at 85% -10%,rgba(254,0,206,.3),transparent 60%),
@@ -132,6 +134,7 @@
     .brand img{height:34px}
     .brand b{font-size:.86rem}
     .brand span span{display:none}
+    .navlink{display:none}
     .nav-cta{font-size:.8rem;padding:10px 13px}
   }
 </style>
@@ -204,7 +207,10 @@
       <img src="agenda-cheia/logo.png" alt="Adonay" />
       <span><b>Adonay</b><span>Marketing para o setor pet</span></span>
     </a>
-    <a class="nav-cta" href="#opcoes" data-wa>Ver as opções</a>
+    <div style="display:flex;align-items:center;gap:16px">
+      <a class="navlink" href="servicos/">Serviços e valores</a>
+      <a class="nav-cta" href="servicos/">Ver as opções</a>
+    </div>
   </div>
 </header>
 
@@ -276,7 +282,82 @@
   </div>
 </section>
 
-<section class="sect sect--soft">
+<section class="sect sect--soft" id="servicos">
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:32px">
+      <span class="eyebrow">Mais que um pacote</span>
+      <h2>Também faço isso separado</h2>
+      <p class="lead" style="max-width:620px;margin:14px auto 0">
+        Não precisa contratar o pacote inteiro. Dá para comprar só o que está faltando no seu negócio —
+        cada serviço com preço fechado, na tabela.
+      </p>
+    </div>
+
+    <div class="grid g2">
+      <a class="offer" href="servicos/#redes">
+        <span class="tag">A partir de</span>
+        <h3>Gestão de redes sociais</h3>
+        <p class="desc">Conteúdo autoral com calendário, legenda e relatório — no seu perfil.</p>
+        <div class="val">R$ 197<small>/mês</small></div>
+        <ul>
+          <li>4 a 30 posts por mês, conforme o plano</li>
+          <li>Arte e legenda prontas, só publicar</li>
+          <li>WhatsApp automático configurado</li>
+          <li>Reunião mensal em vídeo</li>
+        </ul>
+        <span class="go">Ver os 7 planos →</span>
+      </a>
+
+      <a class="offer" href="servicos/#trafego">
+        <span class="tag">A partir de</span>
+        <h3>Tráfego pago</h3>
+        <p class="desc">Anúncio no Meta e no Google para o WhatsApp tocar e a agenda encher.</p>
+        <div class="val">R$ 500<small>/mês</small></div>
+        <ul>
+          <li>1 campanha ativa com 2 anúncios</li>
+          <li>Otimização e relatório mensal</li>
+          <li>Remarketing nos planos maiores</li>
+          <li>Verba do anúncio à parte</li>
+        </ul>
+        <span class="go">Ver os planos →</span>
+      </a>
+
+      <a class="offer" href="servicos/#prompts">
+        <span class="tag">O mais barato para começar</span>
+        <h3>Adonay Pet Prompts</h3>
+        <p class="desc">Um mês inteiro de posts prontos — você copia, preenche e publica.</p>
+        <div class="val">R$ 29,90<small>/mês</small></div>
+        <ul>
+          <li>30 prompts premium, um por dia</li>
+          <li>Legenda sugerida em cada dia</li>
+          <li>Criador de post com a sua logo</li>
+          <li>Pack avulso a partir de R$ 19,90</li>
+        </ul>
+        <span class="go">Ver como funciona →</span>
+      </a>
+
+      <a class="offer" href="servicos/#avulsos">
+        <span class="tag">Pagamento único</span>
+        <h3>Serviços avulsos</h3>
+        <p class="desc">Peça o que precisa, na hora que precisa. Sem mensalidade.</p>
+        <div class="val">R$ 37<small> avulso</small></div>
+        <ul>
+          <li>Post, carrossel e Reels</li>
+          <li>Logomarca, figurinhas e música</li>
+          <li>Catálogo em PDF</li>
+          <li>Site e chatbot com IA</li>
+        </ul>
+        <span class="go">Ver a tabela completa →</span>
+      </a>
+    </div>
+
+    <div style="text-align:center;margin-top:30px">
+      <a class="btn btn--dark" href="servicos/">Ver todos os serviços e valores →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sect">
   <div class="wrap">
     <span class="eyebrow">Como funciona</span>
     <h2>Sem reunião, sem contrato longo, sem enrolação</h2>
@@ -308,7 +389,7 @@
   </div>
 </section>
 
-<section class="sect">
+<section class="sect sect--soft">
   <div class="wrap">
     <span class="eyebrow">Prova</span>
     <h2>O que eu faço, feito em casa</h2>
@@ -327,7 +408,7 @@
   </div>
 </section>
 
-<section class="sect sect--soft">
+<section class="sect">
   <div class="wrap narrow" style="text-align:center">
     <span class="eyebrow">Antes de contratar</span>
     <h2>Quer entender o caminho antes de pagar por ele?</h2>
@@ -355,6 +436,7 @@
       <a href="https://wa.me/5524998669962" target="_blank" rel="noopener">WhatsApp (24) 99866-9962</a>
       <a href="https://www.instagram.com/adonay.mkt/" target="_blank" rel="noopener">Instagram @adonay.mkt</a>
       <a href="https://www.facebook.com/Adonaymidiasocial" target="_blank" rel="noopener">Facebook</a>
+      <a href="servicos/">Serviços e valores</a>
       <a href="agenda-cheia/">Pet shop</a>
       <a href="marketing-para-pet-shop/">Guia de marketing</a>
       <a href="google-meu-negocio/">Google</a>
