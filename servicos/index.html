@@ -200,6 +200,7 @@
 
     /* comparação vira blocos no celular */
     table.comp,table.comp tbody,table.comp tr,table.comp td{display:block;width:100%}
+    table.comp tr td{width:100%!important;display:block}
     table.comp thead{display:none}
     table.comp tr{border-top:1px solid var(--linha);padding:8px 0}
     table.comp tr:first-child{border-top:0}
@@ -208,8 +209,10 @@
     table.comp td:nth-child(2)::before{content:"Google R$ 497 · ";color:#8A7F96;font-weight:600}
     table.comp td:nth-child(3)::before{content:"Agenda Cheia R$ 997 · ";color:#8A7F96;font-weight:600}
     table.comp td:not(:first-child){font-size:.85rem;padding-bottom:2px}
-    table.comp .cta td::before{display:none}
-    table.comp .cta a{display:block;text-align:center;margin:4px 0}
+    table.comp .cta td{padding:0 16px 6px}
+    table.comp .cta td:first-child{display:none}
+    table.comp .cta td::before{display:none!important}
+    table.comp .cta a{display:block;text-align:center;margin:8px 0 0;padding:14px 18px}
     table.comp .sec td{font-size:.68rem}
   }
 </style>
