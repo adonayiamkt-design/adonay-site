@@ -152,17 +152,15 @@
   table.comp th .p{display:block;font-size:1.45rem;font-weight:900;color:var(--roxo);margin-top:6px;line-height:1.1}
   table.comp th .p small{display:block;font-size:.7rem;font-weight:600;color:var(--cinza);margin-top:2px}
   table.comp th .sub{display:block;font-size:.76rem;font-weight:600;color:var(--cinza);margin-top:6px;line-height:1.35}
-  table.comp td:first-child{font-weight:700;color:#3A3344}
-  table.comp td:not(:first-child){text-align:center;white-space:nowrap;font-weight:800;width:31%}
+  table.comp td:first-child{font-weight:700;color:#3A3344;white-space:normal}
+  table.comp td:not(:first-child){text-align:center;white-space:normal;font-weight:700;width:31%;
+    color:#2E2838;line-height:1.45}
   table.comp td.hi{background:#FDF8FF}
-  table.comp td.yes{color:#0E9F6E;font-size:1.05rem}
-  table.comp td.no{color:#C9C0D4;font-weight:600}
-  table.comp td.money{color:#7E01E0;font-size:.88rem}
-  table.comp td.money small{display:block;color:#8A7F96;font-size:.72rem;font-weight:600}
+  table.comp td i{font-style:normal;font-size:1.02em;line-height:1}
+  table.comp td i.ok{color:#0E9F6E}
+  table.comp td i.x{opacity:.4}
   table.comp tbody tr:nth-child(even) td{background:#FCFAFE}
   table.comp tbody tr:nth-child(even) td.hi{background:#FAF1FD}
-  table.comp .sec td{background:#F8F5FC!important;font-size:.7rem;letter-spacing:.09em;
-    text-transform:uppercase;color:#6B5C7A;font-weight:900;padding:8px 16px;text-align:left}
   table.comp .cta td{padding:18px 16px;border-top:1px solid var(--linha)}
   table.comp .cta a{display:inline-block;text-decoration:none;font-weight:800;font-size:.86rem;
     padding:11px 18px;border-radius:10px}
@@ -571,21 +569,21 @@
 <section class="sect" id="comparar">
   <div class="wrap">
     <span class="eyebrow">Lado a lado</span>
-    <h2>Google sozinho ou o pacote completo?</h2>
-    <p class="lead" style="max-width:680px;margin-top:12px">
-      Os dois incluem o perfil no Google. A diferença está no que vem <b>depois</b>: um arruma e entrega;
-      o outro continua trabalhando todo mês.
+    <h2>Google Meu Negócio ou Agenda Cheia?</h2>
+    <p class="lead" style="max-width:690px;margin-top:12px">
+      O perfil no Google está nos dois. O que muda é o que vem <b>depois da entrega</b>:
+      um trabalho encerra, o outro continua rodando todo mês.
     </p>
 
     <div class="comp-wrap">
       <table class="comp">
         <thead>
           <tr>
-            <th><span class="t">O que está incluso</span></th>
+            <th><span class="t">Lado a lado</span></th>
             <th>
               <span class="t">Google Meu Negócio</span>
               <span class="p">R$ 497<small>pagamento único</small></span>
-              <span class="sub">Arrumação do perfil, feita uma vez</span>
+              <span class="sub">Arrumo o perfil uma vez e entrego</span>
             </th>
             <th class="hi">
               <span class="t">Agenda Cheia</span>
@@ -595,62 +593,71 @@
           </tr>
         </thead>
         <tbody>
-          <tr class="sec"><td colspan="3">O perfil no Google</td></tr>
           <tr>
-            <td>Perfil 100% preenchido e revisado</td>
-            <td class="yes">✓</td>
-            <td class="yes hi">✓</td>
+            <td>Cobrança</td>
+            <td>Uma vez (pagamento único)</td>
+            <td class="hi">Mensal, todo mês</td>
           </tr>
           <tr>
-            <td>8 a 15 serviços cadastrados e fotos organizadas</td>
-            <td class="yes">✓</td>
-            <td class="yes hi">✓</td>
+            <td>Duração do trabalho</td>
+            <td>Entrega em até 7 dias e encerra</td>
+            <td class="hi">Contínuo, mês a mês</td>
           </tr>
           <tr>
-            <td>Plano de avaliações e respostas prontas</td>
-            <td class="yes">✓</td>
-            <td class="yes hi">✓</td>
+            <td>Perfil no Google</td>
+            <td><i class="ok">✅</i> Completo e otimizado</td>
+            <td class="hi"><i class="ok">✅</i> Completo e otimizado</td>
+          </tr>
+          <tr>
+            <td>Serviços cadastrados</td>
+            <td>8 a 15 serviços</td>
+            <td class="hi"><i class="ok">✅</i> (mesmo trabalho)</td>
+          </tr>
+          <tr>
+            <td>Roteiro de fotos e plano de avaliações</td>
+            <td><i class="ok">✅</i></td>
+            <td class="hi"><i class="ok">✅</i></td>
           </tr>
           <tr>
             <td>Posts no perfil do Google</td>
-            <td class="no">—</td>
-            <td class="hi">4 por mês</td>
-          </tr>
-
-          <tr class="sec"><td colspan="3">Conteúdo e anúncio</td></tr>
-          <tr>
-            <td>30 posts por mês com a sua logo (Instagram e Facebook)</td>
-            <td class="no">—</td>
-            <td class="yes hi">✓</td>
+            <td><i class="x">❌</i></td>
+            <td class="hi"><i class="ok">✅</i> 4 por mês</td>
           </tr>
           <tr>
-            <td>Tráfego pago gerenciado (Google Ads + Meta Ads)</td>
-            <td class="no">—</td>
-            <td class="yes hi">✓</td>
+            <td>Posts para Instagram/Facebook</td>
+            <td><i class="x">❌</i></td>
+            <td class="hi"><i class="ok">✅</i> 30 por mês com a sua logo</td>
           </tr>
           <tr>
-            <td>Relatório mensal de ligações, cliques e rotas</td>
-            <td class="no">—</td>
-            <td class="yes hi">✓</td>
+            <td>Gestão de avaliações</td>
+            <td>Só o plano (como pedir)</td>
+            <td class="hi"><i class="ok">✅</i> Contínua</td>
           </tr>
-
-          <tr class="sec"><td colspan="3">Continuidade e custos</td></tr>
           <tr>
-            <td>Manutenção do perfil depois da entrega</td>
-            <td class="money">R$ 197/mês<small>opcional</small></td>
-            <td class="hi">Inclusa</td>
+            <td>Tráfego pago (Google Ads + Meta Ads)</td>
+            <td><i class="x">❌</i></td>
+            <td class="hi"><i class="ok">✅</i> Gerenciado todo mês</td>
+          </tr>
+          <tr>
+            <td>Relatório mensal</td>
+            <td><i class="x">❌</i></td>
+            <td class="hi"><i class="ok">✅</i> Ligações, cliques e rotas</td>
+          </tr>
+          <tr>
+            <td>Manutenção</td>
+            <td>Opcional: <b>R$ 197/mês</b></td>
+            <td class="hi">Já está dentro</td>
+          </tr>
+          <tr>
+            <td>Verba do anúncio</td>
+            <td>Não se aplica</td>
+            <td class="hi">À parte, paga por você ao Meta/Google</td>
           </tr>
           <tr>
             <td>Fidelidade</td>
             <td>Nenhuma</td>
-            <td class="hi">Nenhuma</td>
+            <td class="hi">Nenhuma (mês a mês)</td>
           </tr>
-          <tr>
-            <td>Verba do anúncio</td>
-            <td class="no">Não se aplica</td>
-            <td class="hi">À parte, paga por você</td>
-          </tr>
-
           <tr class="cta">
             <td></td>
             <td><a class="a1" href="https://wa.me/5524998669962?text=Ol%C3%A1!%20Quero%20s%C3%B3%20a%20otimiza%C3%A7%C3%A3o%20do%20Google%20Meu%20Neg%C3%B3cio%20(R%24%20497)." target="_blank" rel="noopener" data-wa>Quero só o Google</a></td>
