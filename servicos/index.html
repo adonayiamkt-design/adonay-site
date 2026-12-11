@@ -68,31 +68,32 @@
     padding:11px 18px;border-radius:10px;font-size:.9rem;white-space:nowrap}
 
   .hero{background:
-      radial-gradient(1000px 480px at 85% -10%,rgba(254,0,206,.3),transparent 60%),
-      radial-gradient(900px 500px at 5% 110%,rgba(126,1,224,.45),transparent 65%),
-      var(--noite);
-    color:#fff;padding:clamp(40px,7vw,68px) 0 clamp(40px,6vw,60px)}
+      radial-gradient(900px 420px at 88% -14%,rgba(254,0,206,.11),transparent 62%),
+      radial-gradient(820px 460px at 0% 110%,rgba(126,1,224,.11),transparent 68%),
+      #FCFAFE;
+    color:var(--texto);border-bottom:1px solid var(--linha);
+    padding:clamp(34px,6vw,56px) 0 clamp(36px,5.5vw,54px)}
   .badge{display:inline-flex;align-items:center;gap:8px;background:var(--magenta);color:#fff;
     font-weight:800;font-size:.76rem;letter-spacing:.06em;padding:8px 16px;border-radius:999px;
     text-transform:uppercase;margin-bottom:20px}
-  .hero p.sub{font-size:clamp(1rem,2.2vw,1.14rem);color:#D9CEE4;max-width:640px;margin:16px 0 26px}
-  .hero p.sub strong{color:#fff}
+  .hero p.sub{font-size:clamp(1rem,2.2vw,1.14rem);color:var(--cinza);max-width:640px;margin:16px 0 26px}
+  .hero p.sub strong{color:#12001C}
   .btns{display:flex;gap:12px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;
     border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none;border:0;cursor:pointer;
     transition:transform .15s}
   .btn:hover{transform:translateY(-2px)}
   .btn--primary{background:var(--magenta);color:#fff;box-shadow:0 12px 30px rgba(254,0,206,.35)}
-  .btn--ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
+  .btn--ghost{background:#fff;color:var(--roxo);border:1px solid #DCCBEF}
   .btn--dark{background:var(--roxo);color:#fff}
   .btn--sm{padding:13px 22px;font-size:.94rem}
-  .micro{font-size:.82rem;color:#AFA0BD;margin-top:15px}
+  .micro{font-size:.82rem;color:#6B5C7A;margin-top:15px}
 
   .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
   .chips a{display:inline-block;text-decoration:none;font-size:.86rem;font-weight:700;
-    color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    color:var(--roxo);background:#fff;border:1px solid #E4D8F2;
     padding:9px 16px;border-radius:999px}
-  .chips a:hover{background:var(--magenta);border-color:var(--magenta)}
+  .chips a:hover{background:var(--magenta);border-color:var(--magenta);color:#fff}
 
   .grid{display:grid;gap:18px}
   .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
@@ -398,8 +399,7 @@
 
 <section class="hero" id="topo">
   <div class="wrap">
-    <span class="badge">Tabela 2027 · preço na mesa</span>
-    <h1>Todos os serviços,<br />com o preço escrito</h1>
+    <h1>Serviços e valores</h1>
     <p class="sub">
       Gestão de redes sociais, <strong>tráfego pago</strong>, <strong>Google Meu Negócio</strong>,
       <strong>prompts de conteúdo</strong>, site e serviços avulsos.
@@ -685,6 +685,15 @@
       anexa a sua logomarca e o ChatGPT cria a arte em padrão de agência.
     </p>
 
+    <div class="note" style="margin-top:24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between;background:linear-gradient(120deg,#F6ECFF,#FFF2FC);border-left-color:var(--roxo)">
+      <div style="flex:1;min-width:250px">
+        <b style="font-size:1.02rem">Teste grátis por 3 dias, antes de pagar.</b><br />
+        Abra o app de teste e veja o mês inteiro de posts prontos funcionando — os 30 prompts, as legendas
+        e o criador de post com a sua logo. Sem pagar nada.
+      </div>
+      <a class="btn btn--primary" href="https://muse.ai/s/adonay-pet-prompts-teste-gratis-3-dias-cm6oxvxfxlxtxxge/H2tITFIMB6Do7kHhTGvUwSqpVSIkc0ucXyD06CoSqOI" target="_blank" rel="noopener">Abrir o teste grátis →</a>
+    </div>
+
     <div class="grid g2" style="margin-top:26px">
       <div class="tier hi">
         <div class="tierhead"><b>Assinatura mensal</b><span class="badge2">Cancela quando quiser</span></div>
@@ -713,14 +722,6 @@
           <a class="btn btn--dark btn--sm" href="https://adonay-pet-prompts.vercel.app" target="_blank" rel="noopener">Ver o app →</a>
         </div>
       </div>
-    </div>
-
-    <div class="note" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between;background:linear-gradient(120deg,#F6ECFF,#FFF2FC);border-left-color:var(--roxo)">
-      <div style="flex:1;min-width:240px">
-        <b>Teste grátis por 3 dias.</b> Abra o app de teste, veja os 30 posts do mês e use como quiser —
-        sem pagar nada.
-      </div>
-      <a class="btn btn--dark btn--sm" href="https://muse.ai/s/adonay-pet-prompts-teste-gratis-3-dias-cm6oxvxfxlxtxxge/H2tITFIMB6Do7kHhTGvUwSqpVSIkc0ucXyD06CoSqOI" target="_blank" rel="noopener">Testar grátis 3 dias →</a>
     </div>
 
     <div style="margin-top:24px">
