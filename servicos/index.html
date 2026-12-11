@@ -141,6 +141,34 @@
   .note ul{margin:10px 0 0 18px}
   .note li{margin-bottom:5px}
 
+  /* Comparação lado a lado */
+  .comp-wrap{margin-top:26px;border:1px solid var(--linha);border-radius:18px;overflow:hidden;background:#fff}
+  table.comp{width:100%;border-collapse:collapse;font-size:.92rem}
+  table.comp th,table.comp td{padding:13px 16px;border-top:1px solid var(--linha);vertical-align:middle;text-align:left}
+  table.comp thead th{border-top:0;background:#F8F5FC;padding:18px 16px;vertical-align:top;width:31%}
+  table.comp thead th:first-child{width:38%;background:#FBF9FD}
+  table.comp thead th.hi{background:#FDF1FE}
+  table.comp th .t{display:block;font-size:1rem;font-weight:800;color:#1A1A1A}
+  table.comp th .p{display:block;font-size:1.45rem;font-weight:900;color:var(--roxo);margin-top:6px;line-height:1.1}
+  table.comp th .p small{display:block;font-size:.7rem;font-weight:600;color:var(--cinza);margin-top:2px}
+  table.comp th .sub{display:block;font-size:.76rem;font-weight:600;color:var(--cinza);margin-top:6px;line-height:1.35}
+  table.comp td:first-child{font-weight:700;color:#3A3344}
+  table.comp td:not(:first-child){text-align:center;white-space:nowrap;font-weight:800;width:31%}
+  table.comp td.hi{background:#FDF8FF}
+  table.comp td.yes{color:#0E9F6E;font-size:1.05rem}
+  table.comp td.no{color:#C9C0D4;font-weight:600}
+  table.comp td.money{color:#7E01E0;font-size:.88rem}
+  table.comp td.money small{display:block;color:#8A7F96;font-size:.72rem;font-weight:600}
+  table.comp tbody tr:nth-child(even) td{background:#FCFAFE}
+  table.comp tbody tr:nth-child(even) td.hi{background:#FAF1FD}
+  table.comp .sec td{background:#F8F5FC!important;font-size:.7rem;letter-spacing:.09em;
+    text-transform:uppercase;color:#6B5C7A;font-weight:900;padding:8px 16px;text-align:left}
+  table.comp .cta td{padding:18px 16px;border-top:1px solid var(--linha)}
+  table.comp .cta a{display:inline-block;text-decoration:none;font-weight:800;font-size:.86rem;
+    padding:11px 18px;border-radius:10px}
+  table.comp .cta .a1{background:#F3EDF9;color:var(--roxo)}
+  table.comp .cta .a2{background:var(--roxo);color:#fff}
+
   .faq{margin-top:24px;border-top:1px solid var(--linha)}
   .faq details{border-bottom:1px solid var(--linha);padding:16px 0}
   .faq summary{cursor:pointer;font-weight:800;font-size:1rem;list-style:none}
@@ -169,6 +197,20 @@
     table.resp tr:first-child{border-top:0}
     table.resp td{border:0;padding:5px 16px}
     table.resp td:last-child{text-align:left;padding-top:2px;padding-bottom:10px}
+
+    /* comparação vira blocos no celular */
+    table.comp,table.comp tbody,table.comp tr,table.comp td{display:block;width:100%}
+    table.comp thead{display:none}
+    table.comp tr{border-top:1px solid var(--linha);padding:8px 0}
+    table.comp tr:first-child{border-top:0}
+    table.comp td{border:0;padding:3px 16px;text-align:left!important;white-space:normal}
+    table.comp td:first-child{font-size:.86rem;padding-top:11px}
+    table.comp td:nth-child(2)::before{content:"Google R$ 497 · ";color:#8A7F96;font-weight:600}
+    table.comp td:nth-child(3)::before{content:"Agenda Cheia R$ 997 · ";color:#8A7F96;font-weight:600}
+    table.comp td:not(:first-child){font-size:.85rem;padding-bottom:2px}
+    table.comp .cta td::before{display:none}
+    table.comp .cta a{display:block;text-align:center;margin:4px 0}
+    table.comp .sec td{font-size:.68rem}
   }
 </style>
 
@@ -371,6 +413,7 @@
     <nav class="chips" aria-label="Ir para um serviço">
       <a href="#redes">Gestão de redes</a>
       <a href="#trafego">Agenda Cheia + tráfego pago</a>
+      <a href="#comparar">Comparar lado a lado</a>
       <a href="#prompts">Prompts</a>
       <a href="#google">Google Meu Negócio</a>
       <a href="#site">Site e automação</a>
@@ -521,6 +564,106 @@
   </div>
 </section>
 
+<!-- ============ COMPARAÇÃO ============ -->
+<section class="sect" id="comparar">
+  <div class="wrap">
+    <span class="eyebrow">Lado a lado</span>
+    <h2>Google sozinho ou o pacote completo?</h2>
+    <p class="lead" style="max-width:680px;margin-top:12px">
+      Os dois incluem o perfil no Google. A diferença está no que vem <b>depois</b>: um arruma e entrega;
+      o outro continua trabalhando todo mês.
+    </p>
+
+    <div class="comp-wrap">
+      <table class="comp">
+        <thead>
+          <tr>
+            <th><span class="t">O que está incluso</span></th>
+            <th>
+              <span class="t">Google Meu Negócio</span>
+              <span class="p">R$ 497<small>pagamento único</small></span>
+              <span class="sub">Arrumação do perfil, feita uma vez</span>
+            </th>
+            <th class="hi">
+              <span class="t">Agenda Cheia</span>
+              <span class="p">R$ 997<small>/mês · 1º mês R$ 498,50</small></span>
+              <span class="sub">Operação completa, todo mês</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="sec"><td colspan="3">O perfil no Google</td></tr>
+          <tr>
+            <td>Perfil 100% preenchido e revisado</td>
+            <td class="yes">✓</td>
+            <td class="yes hi">✓</td>
+          </tr>
+          <tr>
+            <td>8 a 15 serviços cadastrados e fotos organizadas</td>
+            <td class="yes">✓</td>
+            <td class="yes hi">✓</td>
+          </tr>
+          <tr>
+            <td>Plano de avaliações e respostas prontas</td>
+            <td class="yes">✓</td>
+            <td class="yes hi">✓</td>
+          </tr>
+          <tr>
+            <td>Posts no perfil do Google</td>
+            <td class="no">—</td>
+            <td class="hi">4 por mês</td>
+          </tr>
+
+          <tr class="sec"><td colspan="3">Conteúdo e anúncio</td></tr>
+          <tr>
+            <td>30 posts por mês com a sua logo (Instagram e Facebook)</td>
+            <td class="no">—</td>
+            <td class="yes hi">✓</td>
+          </tr>
+          <tr>
+            <td>Tráfego pago gerenciado (Google Ads + Meta Ads)</td>
+            <td class="no">—</td>
+            <td class="yes hi">✓</td>
+          </tr>
+          <tr>
+            <td>Relatório mensal de ligações, cliques e rotas</td>
+            <td class="no">—</td>
+            <td class="yes hi">✓</td>
+          </tr>
+
+          <tr class="sec"><td colspan="3">Continuidade e custos</td></tr>
+          <tr>
+            <td>Manutenção do perfil depois da entrega</td>
+            <td class="money">R$ 197/mês<small>opcional</small></td>
+            <td class="hi">Inclusa</td>
+          </tr>
+          <tr>
+            <td>Fidelidade</td>
+            <td>Nenhuma</td>
+            <td class="hi">Nenhuma</td>
+          </tr>
+          <tr>
+            <td>Verba do anúncio</td>
+            <td class="no">Não se aplica</td>
+            <td class="hi">À parte, paga por você</td>
+          </tr>
+
+          <tr class="cta">
+            <td></td>
+            <td><a class="a1" href="https://wa.me/5524998669962?text=Ol%C3%A1!%20Quero%20s%C3%B3%20a%20otimiza%C3%A7%C3%A3o%20do%20Google%20Meu%20Neg%C3%B3cio%20(R%24%20497)." target="_blank" rel="noopener" data-wa>Quero só o Google</a></td>
+            <td class="hi"><a class="a2" href="https://wa.me/5524998669962?text=Ol%C3%A1!%20Quero%20o%20Agenda%20Cheia%20completo." target="_blank" rel="noopener" data-wa>Quero o Agenda Cheia</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note">
+      <b>Não pague os dois.</b> Se você contrata o Agenda Cheia, a otimização do Google <b>já está incluída</b>.
+      O plano de R$ 497 é para quem quer só arrumar o perfil agora e cuidar do resto por conta própria.
+    </div>
+  </div>
+</section>
+
 <!-- ============ PROMPTS ============ -->
 <section class="sect" id="prompts">
   <div class="wrap">
@@ -560,6 +703,14 @@
           <a class="btn btn--dark btn--sm" href="https://adonay-pet-prompts.vercel.app" target="_blank" rel="noopener">Ver o app →</a>
         </div>
       </div>
+    </div>
+
+    <div class="note" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between;background:linear-gradient(120deg,#F6ECFF,#FFF2FC);border-left-color:var(--roxo)">
+      <div style="flex:1;min-width:240px">
+        <b>Teste grátis por 3 dias.</b> Abra o app de teste, veja os 30 posts do mês e use como quiser —
+        sem pagar nada.
+      </div>
+      <a class="btn btn--dark btn--sm" href="https://muse.ai/s/adonay-pet-prompts-teste-gratis-3-dias-cm6oxvxfxlxtxxge/H2tITFIMB6Do7kHhTGvUwSqpVSIkc0ucXyD06CoSqOI" target="_blank" rel="noopener">Testar grátis 3 dias →</a>
     </div>
 
     <div style="margin-top:24px">

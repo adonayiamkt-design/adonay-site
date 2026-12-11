@@ -73,7 +73,28 @@
       radial-gradient(1000px 480px at 85% -10%,rgba(254,0,206,.3),transparent 60%),
       radial-gradient(900px 500px at 5% 110%,rgba(126,1,224,.45),transparent 65%),
       var(--noite);
-    color:#fff;padding:clamp(40px,7vw,72px) 0 clamp(44px,7vw,76px)}
+    color:#fff;padding:clamp(34px,6vw,64px) 0 clamp(44px,7vw,76px)}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,54px);align-items:center}
+  .hero h1{font-size:clamp(1.9rem,3.7vw,2.7rem)}
+  .hero-visual{position:relative;width:100%;max-width:440px;justify-self:end}
+  .hv-main{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;
+    background:linear-gradient(165deg,#3B0660 0%,#1E0130 55%,#12001C 100%);
+    border:1px solid rgba(255,255,255,.16);box-shadow:0 34px 80px rgba(0,0,0,.5)}
+  .hv-main::after{content:"";position:absolute;inset:0;
+    background:radial-gradient(340px 240px at 50% 10%,rgba(254,0,206,.28),transparent 70%)}
+  .hv-main img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;
+    object-position:bottom center}
+  .hv-dog{position:absolute;z-index:4;top:-16px;right:14px;width:92px;height:92px;border-radius:50%;
+    overflow:hidden;border:4px solid #fff;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+  .hv-dog img{width:100%;height:100%;object-fit:cover}
+  .hv-card{position:absolute;z-index:5;background:#fff;color:#1A1A1A;border-radius:14px;
+    padding:11px 14px;max-width:190px;line-height:1.3;box-shadow:0 18px 44px rgba(0,0,0,.35)}
+  .hv-card b{display:block;font-size:1.08rem;color:var(--roxo);line-height:1.1}
+  .hv-card span{display:block;font-size:.72rem;color:#5C5C66;margin-top:3px}
+  .hv-google{top:26px;left:-20px}
+  .hv-price{bottom:20px;left:-16px;background:var(--magenta);color:#fff}
+  .hv-price b{color:#fff}
+  .hv-price span{color:#FFE1F8}
   .badge{display:inline-flex;align-items:center;gap:8px;background:var(--magenta);color:#fff;
     font-weight:800;font-size:.76rem;letter-spacing:.06em;padding:8px 16px;border-radius:999px;
     text-transform:uppercase;margin-bottom:20px}
@@ -97,6 +118,19 @@
   .grid{display:grid;gap:18px}
   .g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
   .g3{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+
+  .petband{padding:22px 0 0;background:#fff}
+  .petband-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .petband-grid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+  .petband p{text-align:center;font-size:.86rem;color:var(--cinza);margin-top:14px}
+
+  .about-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(24px,4vw,46px);align-items:center}
+  .about-photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;
+    background:linear-gradient(165deg,#3B0660 0%,#1E0130 55%,#12001C 100%);
+    box-shadow:0 24px 60px rgba(24,0,40,.18)}
+  .about-photo img{width:100%;height:100%;object-fit:contain;object-position:bottom center}
+  .about-photo .tag{position:absolute;left:12px;bottom:12px;right:12px;background:rgba(255,255,255,.95);
+    border-radius:10px;padding:8px 12px;font-size:.78rem;font-weight:800;color:var(--roxo);text-align:center}
 
   .offer{display:block;text-decoration:none;background:#fff;border:2px solid var(--linha);
     border-radius:20px;padding:30px;transition:border-color .15s,transform .15s,box-shadow .15s;
@@ -127,6 +161,17 @@
   .wa-float{position:fixed;right:16px;bottom:16px;z-index:120;background:#25D366;color:#fff;
     width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
     box-shadow:0 10px 24px rgba(0,0,0,.25);text-decoration:none;font-size:1.6rem}
+
+  @media(max-width:860px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-visual{justify-self:center;max-width:330px;margin-top:22px}
+    .hv-google{left:-6px;top:14px;max-width:170px}
+    .hv-price{left:-6px;bottom:12px}
+    .hv-dog{width:78px;height:78px;top:-12px;right:8px}
+    .hv-google{display:none}
+    .about-grid{grid-template-columns:1fr}
+    .about-photo{max-width:320px;margin:0 auto}
+  }
 
   @media(max-width:520px){
     .nums{grid-template-columns:1fr}
@@ -217,24 +262,54 @@
 
 <section class="hero" id="topo">
   <div class="wrap">
-    <span class="badge">🌎 Atendimento em todo o Brasil</span>
-    <h1>Seu negócio aparecendo<br />pra quem já está procurando</h1>
-    <p class="sub">
-      <strong>Google Meu Negócio</strong>, <strong>conteúdo pronto com a sua logo</strong> e
-      <strong>anúncio local</strong> — para pet shop, banho e tosa e qualquer negócio que vive de cliente da região.
-      Tudo à distância, sem reunião presencial.
-    </p>
-    <div class="btns">
-      <a class="btn btn--primary" href="#opcoes">Ver as opções →</a>
-      <a class="btn btn--ghost" href="https://wa.me/5524998669962?text=Ol%C3%A1!%20Quero%20um%20diagn%C3%B3stico%20gr%C3%A1tis%20do%20meu%20Google." target="_blank" rel="noopener" data-wa>Falar no WhatsApp</a>
+    <div class="hero-grid">
+      <div>
+        <span class="badge">🌎 Atendimento em todo o Brasil</span>
+        <h1>Seu pet shop na frente de quem já está procurando</h1>
+        <p class="sub">
+          <strong>Google Meu Negócio</strong>, <strong>tráfego pago no Google e no Meta</strong> e
+          <strong>30 posts prontos com a sua logo</strong> — para pet shop, banho e tosa e clínica veterinária.
+          Tudo à distância, sem reunião presencial.
+        </p>
+        <div class="btns">
+          <a class="btn btn--primary" href="#opcoes">Ver as opções →</a>
+          <a class="btn btn--ghost" href="https://wa.me/5524998669962?text=Ol%C3%A1!%20Quero%20um%20diagn%C3%B3stico%20gr%C3%A1tis%20do%20meu%20Google." target="_blank" rel="noopener" data-wa>Falar no WhatsApp</a>
+        </div>
+        <p class="micro">Diagnóstico grátis em vídeo · Pix ou cartão · sem fidelidade</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hv-main">
+          <img src="img/kuerulline.webp" alt="Kuerulline Silva, fundadora da Adonay" width="1080" height="1350" />
+        </div>
+        <div class="hv-dog"><img src="img/pet-1.jpg" alt="Cachorro tosado em pet shop" width="600" height="600" /></div>
+        <div class="hv-card hv-google">
+          <b>3 perfis</b>
+          <span>é o que o Google mostra antes dos sites na busca local</span>
+        </div>
+        <div class="hv-card hv-price">
+          <b>R$ 498,50</b>
+          <span>1º mês · depois R$&nbsp;997/mês</span>
+        </div>
+      </div>
     </div>
-    <p class="micro">Diagnóstico grátis em vídeo. Resposta em até 1 dia útil.</p>
 
     <div class="nums">
       <div class="n"><b>7 dias</b><span>para o perfil no Google estar no ar e otimizado</span></div>
       <div class="n"><b>3 perfis</b><span>é tudo que o Google mostra antes dos sites quando alguém busca pet shop na região</span></div>
       <div class="n"><b>R$ 498,50</b><span>no primeiro mês — depois R$ 997/mês, sem fidelidade</span></div>
     </div>
+  </div>
+</section>
+
+<section class="petband" aria-label="Banho e tosa, pet shop e clínica veterinária">
+  <div class="wrap">
+    <div class="petband-grid">
+      <img src="img/pet-1.jpg" alt="Cachorro pequeno tosado em pet shop" width="600" height="600" loading="lazy" />
+      <img src="img/pet-2.jpg" alt="Cachorro da raça shih tzu após banho e tosa" width="600" height="600" loading="lazy" />
+      <img src="img/pet-3.jpg" alt="Pet de cliente em atendimento de banho e tosa" width="600" height="600" loading="lazy" />
+    </div>
+    <p>Banho e tosa, pet shop e clínica veterinária — o setor que eu atendo todos os dias.</p>
   </div>
 </section>
 
@@ -281,6 +356,10 @@
         <span class="go">Ver essa opção →</span>
       </a>
     </div>
+
+    <p style="text-align:center;margin-top:24px;font-size:.92rem;color:var(--cinza)">
+      Quer ver item por item? <a href="servicos/#comparar" style="color:var(--roxo);font-weight:800;text-decoration:none">Compare os dois lado a lado →</a>
+    </p>
   </div>
 </section>
 
@@ -355,6 +434,11 @@
 
     <div style="text-align:center;margin-top:30px">
       <a class="btn btn--dark" href="servicos/">Ver todos os serviços e valores →</a>
+      <p style="margin-top:14px;font-size:.9rem;color:var(--cinza)">
+        Ainda em dúvida? <a href="servicos/#comparar" style="color:var(--roxo);font-weight:800;text-decoration:none">Veja a comparação lado a lado</a>
+        &nbsp;·&nbsp;
+        <a href="https://muse.ai/s/adonay-pet-prompts-teste-gratis-3-dias-cm6oxvxfxlxtxxge/H2tITFIMB6Do7kHhTGvUwSqpVSIkc0ucXyD06CoSqOI" target="_blank" rel="noopener" style="color:var(--roxo);font-weight:800;text-decoration:none">Teste grátis de 3 dias do app de prompts</a>
+      </p>
     </div>
   </div>
 </section>
@@ -396,7 +480,12 @@
     <span class="eyebrow">Quem está por trás</span>
     <h2>Quem é a Adonay</h2>
 
-    <div class="grid g2" style="margin-top:22px;align-items:start">
+    <div class="about-grid" style="margin-top:26px">
+      <div class="about-photo">
+        <img src="img/kuerulline.webp" alt="Kuerulline Silva, fundadora da Adonay" width="1080" height="1350" loading="lazy" />
+        <div class="tag">Kuerulline Silva · fundadora</div>
+      </div>
+
       <div>
         <p class="lead" style="margin-bottom:14px">
           Sou <b>Kuerulline Silva</b>, fundadora da Adonay. Cuido de marketing digital
@@ -407,20 +496,17 @@
           É um mercado que vive de cliente da região, de confiança e de aparecer na hora certa —
           e é exatamente isso que eu resolvo.
         </p>
-        <p class="lead">
+        <p class="lead" style="margin-bottom:18px">
           Atendimento <b>100% à distância</b>, em todo o Brasil, por WhatsApp e videochamada.
           Sem reunião presencial e sem letra miúda: você recebe por escrito o que vai ser feito,
           o prazo e o valor antes de começar.
         </p>
-      </div>
 
-      <div class="card">
-        <ul style="list-style:none">
-          <li style="padding:8px 0 8px 26px;position:relative;font-size:.95rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> <b>Especialista no setor pet</b> — não é agência genérica</li>
-          <li style="padding:8px 0 8px 26px;position:relative;font-size:.95rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> <b>Todo o Brasil</b>, atendimento à distância</li>
-          <li style="padding:8px 0 8px 26px;position:relative;font-size:.95rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> <b>Atendimento direto com a fundadora</b>, sem intermediário</li>
-          <li style="padding:8px 0 8px 26px;position:relative;font-size:.95rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> <b>Ferramentas próprias</b>: app de posts e prompts</li>
-          <li style="padding:8px 0 8px 26px;position:relative;font-size:.95rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> <b>Preço fechado</b>, publicado no site</li>
+        <ul style="list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4px 18px">
+          <li style="padding:6px 0 6px 24px;position:relative;font-size:.93rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> Especialista no setor pet</li>
+          <li style="padding:6px 0 6px 24px;position:relative;font-size:.93rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> Todo o Brasil, à distância</li>
+          <li style="padding:6px 0 6px 24px;position:relative;font-size:.93rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> Atendimento direto comigo</li>
+          <li style="padding:6px 0 6px 24px;position:relative;font-size:.93rem"><span style="position:absolute;left:0;color:var(--roxo);font-weight:900">✓</span> Preço fechado no site</li>
         </ul>
       </div>
     </div>
